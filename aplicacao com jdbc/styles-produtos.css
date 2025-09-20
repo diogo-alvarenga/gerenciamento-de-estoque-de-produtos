@@ -1,0 +1,71 @@
+/* styles-produtos.css */
+
+/*estilo para o elemento raiz*/
+.root{
+	-fx-background-color: #f0f8ff;
+
+}
+
+/*estilo para os rótulos*/
+.label{
+	-fx-font-size:14px;
+	-fx-text-fill: black;
+	-fx-font-weight: bold;
+
+}
+
+/*estilo para campo de texto*/
+.text-field{
+	-fx-background-color: white;
+	-fx-border-color:lightgray;
+
+}
+
+/*estilo para botoes*/
+.button{
+	-fx-background-color: #007ACC;
+	-fx-text-fill: white;
+	-fx-font-size: 14px;
+	-fx-cursor: hand;
+
+}
+
+.button-excluir {
+    -fx-background-color: #D9534F;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5;
+}
+
+.button-limpar {
+    -fx-background-color: #CCCCCC;
+    -fx-text-fill: #333333;
+    -fx-background-radius: 5;
+}
+
+/*estilo para botoes com mouse*/
+.button:hover{
+	-fx-background-color: #005A99;
+
+}
+
+.button-excluir:hover {
+    -fx-background-color: #C9302C;
+}
+
+.button-limpar:hover {
+    -fx-background-color: #AAAAAA;
+}
+
+/*estilo para visualização de tabelas*/
+.table-view{
+	-fx-background-color:white;
+	-fx-border-color:lightgray;
+
+}
+
+/*estilo para celulas da tabela*/
+.table-cell{
+	-fx-padding:10px;
+	-fx-border-color: lightgray;
+
+}
